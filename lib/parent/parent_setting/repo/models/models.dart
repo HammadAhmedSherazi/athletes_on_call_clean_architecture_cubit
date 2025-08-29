@@ -1,0 +1,1 @@
+part 'message_request_data_model.dart';

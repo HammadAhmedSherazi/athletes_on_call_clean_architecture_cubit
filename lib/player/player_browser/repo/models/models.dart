@@ -1,0 +1,1 @@
+part 'game_model.dart';

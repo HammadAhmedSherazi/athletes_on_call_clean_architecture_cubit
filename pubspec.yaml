@@ -1,0 +1,59 @@
+name: athletes_on_call
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  general_repository:
+    path: packages/general_repository
+  authentication_repository:
+    path: packages/authentication_repository
+  cache:
+    path: packages/cache
+  localization:
+    path: packages/localization
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  http: ^1.2.2
+  formz: ^0.8.0
+  location: ^6.0.2
+  permission_handler: ^11.3.1
+  flutter_svg: ^2.1.0
+  lottie: ^3.3.1
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
+    - assets/lottie/
+    - assets/icons/
+
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter_28pt-Bold.ttf
+          weight: 300
+        - asset: assets/fonts/Inter_28pt-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter_28pt-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter_28pt-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter_28pt-Bold.ttf
+          weight: 700
+
+

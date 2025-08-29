@@ -1,0 +1,1 @@
+part 'booked_game_model.dart';
